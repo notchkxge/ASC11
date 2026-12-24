@@ -66,14 +66,12 @@ fn void triangle(){
 
     for(int x = 0; x < W; x++){
       if(x == 0) continue;
-      // io::printfn("x: %d", x);
+      // io::printfn("x: %d |", x);
       io::printfn("%d", x);
-      for(int y = 0; y< x; y++){
-        // io::printf("y: %d", 0);
+      if(x == 9) break;
+      for(int y = 0; y< x ; y++){
+        // io::printf("y: %d |", 0);
         io::printf("%d", 0);
-        if(y == 8) {
-            io::print("--------");
-          }
       }
     }
     io::printfn("");
