@@ -51,7 +51,7 @@ for(int s = 0; s < COUNT; s++){
       // io::print(colors[s]);
       // io::print("-");
     }
-    io::print(">");
+    // io::print(">");
     io::print("\e[0m");
       // right++;
   io::print("\n");
